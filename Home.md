@@ -67,8 +67,7 @@ None
 # Presentation Order 
 | Week | Paper | Team |
 |:-----|:-----|:------|
-
-| 2 | 1 | Kumar, Nishith and Perera Kuranapatabendige, Francesco |
+| 2 | 1 | Kumar, Nishith and Chien, Eric |
 | 2 | 2 | Cohen, Roy and Babu, Sindhu |
 | 3 | 1 |  |
 | 3 | 2 |  |
