@@ -92,7 +92,7 @@ None
 | 11 | 1 | Govindaraj, Praveen Kumar and Kesten, Evan and Liu, Zhen |
 | 11 | 2 | Sen, Sonia and Li, Yanbo |
 | 12 | 1 | Wang, Chuyang and Neeraj, Trishala |
-| 12 | 2 | Jiang, Yan, Zhu, Mengjiao, and Peisch, Carolina |
+| 12 | 2 | Jiang, Yan and Zhu, Mengjiao and Peisch, Carolina |
 | 13 | 1 | Zhou, Joyce and Ogunseitan, Suzie-May |
 | 13 | 2 | Chheda, Gautam and Mendez, Andrew |
 
