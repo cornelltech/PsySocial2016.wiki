@@ -75,24 +75,24 @@ None
 | 2 | 2 | Cohen, Roy and Babu, Sindhu |
 | 3 | 1 | Xu, Chumeng and Shim, Clara |
 | 3 | 2 | Liu, Zhen and Wang, Chuyang and Neeraj, Trishala |
-| 4 | 1 | Chheda, Gautam |
-| 4 | 2 | Kesten, Evan |
-| 5 | 1 | Zhang, Shanshan |
-| 5 | 2 | Liu, Zexi |
+| 4 | 1 | Chheda, Gautam and Miao, Lannie Yulan |
+| 4 | 2 | Kesten, Evan and Mendez, Andrew|
+| 5 | 1 | Zhang, Shanshan and Govindaraj, Praveen Kumar|
+| 5 | 2 | Liu, Zexi and Peisch, Carolina |
 | 6 | 1 | Jiang, Yan and Babu, Sindhu |
-| 6 | 2 | Miao, Lannie Yulan and Zhou, Joyce and Kumar, Nishith |
+| 6 | 2 | Zhou, Joyce and Kumar, Nishith |
 | 7 | 1 | Zhu, Mengjiao and Cohen, Roy |
 | 7 | 2 | Parikh, Noopur and Xu, Chumeng |
 | 8 | 1 | Peisch, Carolina |
 | 8 | 2 | Shim, Clara and Govindaraj, Praveen Kumar |
 | 9 | 1 | Liu, Zexi |
-| 9 | 2 | Chien, Jui-Chun and Ogunseitan, Suzie-May |
-| 10 | 1 | Mendez, Andrew and Parikh, Noopur and Miao, Lannie Yulan |
+| 9 | 2 | Chien, Eric and Ogunseitan, Suzie-May |
+| 10 | 1 | Parikh, Noopur and Miao, Lannie Yulan |
 | 10 | 2 | Zhang, Shanshan |
-| 11 | 1 | Govindaraj, Praveen Kumar and Kesten, Evan and Liu, Zhen |
+| 11 | 1 | Kesten, Evan and Liu, Zhen |
 | 11 | 2 | |
 | 12 | 1 | Wang, Chuyang and Neeraj, Trishala |
-| 12 | 2 | Jiang, Yan and Zhu, Mengjiao and Peisch, Carolina |
+| 12 | 2 | Jiang, Yan and Zhu, Mengjiao |
 | 13 | 1 | Zhou, Joyce and Ogunseitan, Suzie-May |
 | 13 | 2 | Chheda, Gautam and Mendez, Andrew |
 
