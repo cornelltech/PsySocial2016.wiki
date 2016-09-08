@@ -90,9 +90,9 @@ None
 | 10 | 1 | Parikh, Noopur and Miao, Lannie Yulan |
 | 10 | 2 | Zhang, Shanshan |
 | 11 | 1 | Kesten, Evan and Liu, Zhen |
-| 11 | 2 | |
+| 11 | 2 | Zhu, Mengjiao |
 | 12 | 1 | Wang, Chuyang and Neeraj, Trishala |
-| 12 | 2 | Jiang, Yan and Zhu, Mengjiao |
+| 12 | 2 | Jiang, Yan |
 | 13 | 1 | Zhou, Joyce and Ogunseitan, Suzie-May |
 | 13 | 2 | Chheda, Gautam and Mendez, Andrew |
 
