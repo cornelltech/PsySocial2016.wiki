@@ -21,10 +21,10 @@
 ### Week 5
 <a name="Ryan2000"></a>Ryan, R. M., & Deci, E. L. (2000). [Intrinsic and extrinsic motivations: Classic definitions and new directions](https://confluence.cornell.edu/download/attachments/327614570/5%20RyanDeci_IntExtDefs%202000.pdf). Contemporary educational psychology, 25(1), 54-67.
 
-<a name="Locke"></a>Locke, E. A., & Latham, G. P. (2006). New directions in goal-setting theory. Current directions in psychological science, 15(5), 265-268.
+<a name="Locke"></a>Locke, E. A., & Latham, G. P. (2006). [New directions in goal-setting theory](https://confluence.cornell.edu/download/attachments/338603584/w5r2-locke-latham.pdf). Current directions in psychological science, 15(5), 265-268.
 
 ### Week 6
-Levy, J. S. (1992). An introduction to prospect theory. Political Psychology, 13(2), 171-186.
+Levy, J. S. (1992). [An introduction to prospect theory](https://confluence.cornell.edu/download/attachments/338603584/w6r1-levy-prospect.pdf). Political Psychology, 13(2), 171-186.
 
 <a name="Thaler2008"></a>Thaler, R. H., & Sunstein, C. R. (2008). [Nudge: Improving Decisions about Health, Wealth, and Happiness (Chapter 1)](https://confluence.cornell.edu/download/attachments/327614570/6%20Nudge%20Chapter%201.pdf). Yale University Press.
 
