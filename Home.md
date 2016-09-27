@@ -29,7 +29,7 @@ Levy, J. S. (1992). [An introduction to prospect theory](https://confluence.corn
 <a name="Thaler2008"></a>Thaler, R. H., & Sunstein, C. R. (2008). [Nudge: Improving Decisions about Health, Wealth, and Happiness (Chapter 1)](https://confluence.cornell.edu/download/attachments/327614570/6%20Nudge%20Chapter%201.pdf). Yale University Press.
 
 ### Week 7
-<a name="Thaler2008"></a>Cialdini, R. B. (2008). Influence: The Psychology of Persuasion (Chapter 2: Reciprocation). Yale University Press.
+<a name="Thaler2008"></a>Cialdini, R. B. (2008). [Influence: The Psychology of Persuasion (Chapter 2: Reciprocation)](https://confluence.cornell.edu/download/attachments/338603584/w7r1-influence.pdf). Yale University Press.
 
 <a name="Foog2002"></a>Fogg, B. J. (2002). [Persuasive technology: using computers to change what we think and do](https://confluence.cornell.edu/download/attachments/327614570/6%20bj_fogg%20Persuasive%20technology%20-%20using%20computers%20to%20change%20what%20we%20think%20and%20do%20-%20Ubiquity%202002.pdf). Ubiquity, 2002 (December), 5.
 
