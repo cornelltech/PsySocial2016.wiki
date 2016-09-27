@@ -57,7 +57,7 @@ Levy, J. S. (1992). [An introduction to prospect theory](https://confluence.corn
 
 <a name="Watts2004"></a>Watts, D. J. (2004). [Six Degrees: The Science of a Connected Age (Chapter 3)](https://confluence.cornell.edu/download/attachments/327614570/11%20Six%20Degrees%20Chapter%203.pdf). W.W. Norton & Co.
 
-<a name="Onnela2007"></a>Centola, D. (2010). The spread of behavior in an online social network experiment. Science, 329(5996):1194-1197
+<a name="Onnela2007"></a>Centola, D. (2010). [The spread of behavior in an online social network experiment](https://confluence.cornell.edu/download/attachments/338603584/W12R2.pdf). Science, 329(5996):1194-1197
 
 ### Week 13
 
