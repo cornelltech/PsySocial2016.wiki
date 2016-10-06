@@ -39,7 +39,7 @@ Levy, J. S. (1992). [An introduction to prospect theory](https://confluence.corn
 <a name="Ross2009"></a>Ross, C., Orr, E. S., Sisic, M., Arseneault, J. M., Simmering, M. G., & Orr, R. R. (2009). [Personality and motivations associated with Facebook use](https://confluence.cornell.edu/download/attachments/327614570/7%20prev%208%20Ross%20personality%20traits%20facebook%20use.pdf). Computers in human behavior, 25(2), 578-586.
 
 ### Week 9
-<a name="Tajfel1971"></a>Tajfel, H., Billig, M. G., Bundy, R. P., & Flament, C. (1971). [Social categorization and intergroup behaviour](https://confluence.cornell.edu/download/attachments/327614570/9%20Tajfel%201971%20MGP%20Social%20categorization%20and%20intergroup%20behaviour.pdf). European Journal of Social Psychology, 1(2), 149-178.
+<a name="Tajfel1971"></a>Tajfel, H., Billig, M. G., Bundy, R. P., & Flament, C. (1971). [Social categorization and intergroup behaviour](https://confluence.cornell.edu/download/attachments/327614570/9%20Tajfel%201971%20MGP%20Social%20categorization%20and%20intergroup%20behaviour.pdf). European Journal of Social Psychology, 1(2), 149-178. **Can skip Experiment 2** (but make sure to read the rest).
 
 <a name="Karau1997"></a>Karau, S. J., & Williams, K. D. (1997). [The effects of group cohesiveness on social loafing and social compensation](https://confluence.cornell.edu/download/attachments/327614570/9%20karau%20williams%20CEM%20experiment.pdf). Group Dynamics: Theory, Research, and Practice, 1(2), 156.
 
