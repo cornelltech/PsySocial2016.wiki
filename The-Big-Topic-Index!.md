@@ -1,12 +1,14 @@
-### Week 2: Attention and Vision
-* Internal and External Attention
-* Inattentional blindness
-* Change blindness
-* Attentional Blink
-* The Silencing Illusion
-* Preattentive processing
-* Visual performance, visual field 
-* Eye movements: Saccades, fixation, scanpath
+### Week 2 
+* Attention
+   * Internal and External Attention
+   * Inattentional blindness
+   * Change blindness
+   * Attentional Blink
+   * The Silencing Illusion
+   * Preattentive processing
+* Vision
+   * Visual performance, visual field 
+   * Eye movements: Saccades, fixation, scanpath
 
 ### Week 3
 
@@ -28,3 +30,47 @@
    * Reward prediction error
 * Social Learning
  
+### Week 5
+* Methods
+   * Operationalization
+   * Sampling
+   * Validity 
+   * Generalizeability
+   * Reliability 
+* Motivation
+   * Maslow hierarchy of needs
+   * Self-Determination Theory
+   * Intrinsic and extrinsic motivation 
+   * Goals and goal setting
+   * Transtheoretical Model (TTM)
+
+### Week 6
+* Decisions
+   * Rational models, utility theory
+   * Prospect theory
+   * Shortcuts to decision making 
+      * Anchoring, defaults, description, availability, representativeness, 
+
+### Week 7
+* Influence
+   * Reciprocity, commitment, consistency, social proof, social roles, liking/similarity
+* Media equation, Computers as social actors
+
+### Week 8
+* Identity
+   * Identity salience
+   * Commitment 
+   * Context collapse
+   * Frontstage and backstage
+   * Signaling theory
+
+* Personality
+   * Personality traits, five factor model
+
+# Week 9 
+* Groups
+   * Minimal group paradigm 
+   * Ingroup Accentuation Principle
+   * Social loafing
+   * Collective Effort Model
+  
