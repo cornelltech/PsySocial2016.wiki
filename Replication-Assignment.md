@@ -12,7 +12,7 @@ This paper you chose should have been published in a peer-reviewed scholarly ven
 
 I strongly recommend that you think hard about the paper and the experiment you chose to replicate.  When picking a paper it may be hard for you to tell if the experiment will be hard to reproduce. Make sure you think about it and consult the teaching staff if necessary.
 
-### 2) Submit your plan for approval (Deadline: October 25)
+### 2) Submit your plan for approval (Deadline: ~~October 25~~ Nov 1st)
 Before getting too far into your project you must get your plan approved. Your project proposal must be written in a structured format, in 400 words or less, and must include each of the following elements:
 
 * Citation information for the paper you want to reproduce, and link to the paper
