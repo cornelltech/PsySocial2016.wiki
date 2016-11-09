@@ -61,7 +61,9 @@ Levy, J. S. (1992). [An introduction to prospect theory](https://confluence.corn
 
 ### Week 13
 
-TBD
+<a name="Muchnik2013"></a> Muchnik, L., Aral, S., & Taylor, S. J. (2013). [Social influence bias: A randomized experiment](https://confluence.cornell.edu/download/attachments/338603584/w13-r1-muchnik.pdf). Science, 341(6146), 647-651.
+
+<a name="Salganik2006"></a> Salganik, M. J., Dodds, P. S., & Watts, D. J. (2006). [Experimental study of inequality and unpredictability in an artificial cultural market](https://confluence.cornell.edu/download/attachments/338603584/w13-r2-salganik.pdf). science, 311(5762), 854-856.
 
 ### Week 14
 
