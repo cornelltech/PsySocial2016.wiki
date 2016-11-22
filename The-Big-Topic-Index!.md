@@ -67,10 +67,35 @@
 * Personality
    * Personality traits, five factor model
 
-# Week 9 
+### Week 9 
 * Groups
    * Minimal group paradigm 
    * Ingroup Accentuation Principle
    * Social loafing
    * Collective Effort Model
   
+### Week 10
+* Computer Mediated Communication 
+   * Media Richness 
+   * Hyperpersonal model
+   * Warranting
+ 
+### Week 11
+* Social Ties
+   * Weak and strong ties
+   * Triadic closure
+   * Bridging and bonding social capital 
+   * Homophily
+
+### Week 12
+* Social Networks
+   * Personal networks
+   * Small world networks
+   * Social Network Analysis
+   * Density and clustering coefficient
+   * Centrality 
+
+### Week 13
+* Influence in networks 
+
+
